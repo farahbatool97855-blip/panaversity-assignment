@@ -19,4 +19,3 @@ These are extra activities that I will do only if I have spare time.
 ## Essential Learning Resources
 * [Panaversity Portal](https://panaversity.org)
 * [My Github Profile](https://github.com)
-*
